@@ -1,0 +1,26 @@
+DATA CLEANING DECISIONS - Q1 DELIVERABLE
+=========================================
+Author: Aobakwe
+Date: [09 February 2026]
+
+JUSTIFICATION FOR DATA HANDLING APPROACH:
+
+- MISSING VALUE IMPUTATION: Applied median imputation to numeric columns
+  (Final_Score, Study_Hours_per_Week, Attendance_Rate) because the median
+  is resistant to outliers and preserves the central tendency of the data
+  better than mean, especially when distributions are skewed.
+
+- DUPLICATE REMOVAL: Removed all duplicate rows to ensure data integrity
+  and prevent artificial inflation of statistics. Each student record
+  must be unique to avoid double-counting in performance analysis.
+
+- SAMPLE SIZE PRESERVATION: Chose imputation over deletion of missing
+  values to maintain statistical power and ensure adequate sample size
+  for reliable descriptive statistics and future modeling.
+
+- VERIFICATION: Confirmed final dataset contains zero missing values and
+  zero duplicates, ensuring clean data for exploratory analysis and
+  stakeholder reporting.
+
+- TRACEABILITY: Original raw data preserved in separate folder; all
+  cleaning steps documented and reproducible via Python script.

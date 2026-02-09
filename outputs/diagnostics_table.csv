@@ -1,0 +1,12 @@
+Metric,Value
+Total Rows (Original),121
+Total Columns,10
+Duplicate Rows Found,1
+Total Missing Values,15
+Missing - Study_Hours_per_Week,5
+Missing - Attendance_Rate,5
+Missing - Previous_Score,0
+Missing - Quiz1,0
+Missing - Quiz2,5
+Missing - Quiz3,0
+Missing - Final_Score,0
